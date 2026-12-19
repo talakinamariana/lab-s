@@ -13,8 +13,8 @@ stdout:
 Наибольшее: 5.000
 Положительных: 3
 Отрицательных: 0
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: "4 1 5" | py mathtool.py stats
 stdin: 4 1 5\n
@@ -31,8 +31,8 @@ stdout:
 Наибольшее: 5.000
 Положительных: 3
 Отрицательных: 0
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: "7" | py mathtool.py stats
 stdin: 7\n
@@ -49,27 +49,27 @@ stdout:
 Наибольшее: 7.000
 Положительных: 1
 Отрицательных: 0
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: "" | py mathtool.py stats
 stdin: \n
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: последовательность пуста
 Код возврата: 1
 
 Команда: "1 2 abc" | py mathtool.py stats
 stdin: 1 2 abc\n
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: abc не является числом
 Код возврата: 1
 
 Команда: py mathtool.py stats --input nosuch.txt
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: файл nosuch.txt не открывается
 Код возврата: 1
 
@@ -79,8 +79,8 @@ stdout:
 S = 1/(1^2+1) - 1/(2^2+1) + 1/(3^2+1) - ...
 Слагаемых: 1
 Сумма ряда: 0.5000
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py series --func sqplus --terms 6
 stdin: <пусто>
@@ -88,8 +88,8 @@ stdout:
 S = 1/(1^2+1) - 1/(2^2+1) + 1/(3^2+1) - ...
 Слагаемых: 6
 Сумма ряда: 0.3526
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py series --func sqplus --eps 0.0001
 stdin: <пусто>
@@ -97,8 +97,8 @@ stdout:
 S = 1/(1^2+1) - 1/(2^2+1) + 1/(3^2+1) - ...
 Слагаемых: 100
 Сумма ряда: 0.3639
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py series --func third --eps 0.0001
 stdin: <пусто>
@@ -106,8 +106,8 @@ stdout:
 S = 1/3 - 1/6 + 1/9 - 1/12 + ...
 Слагаемых: 3334
 Сумма ряда: 0.2310
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py series --func sqplus --terms 10000
 stdin: <пусто>
@@ -115,27 +115,27 @@ stdout:
 S = 1/(1^2+1) - 1/(2^2+1) + 1/(3^2+1) - ...
 Слагаемых: 10000
 Сумма ряда: 0.3640
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py series --func sqplus --terms 10001
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: количество слагаемых вне диапазона
 Код возврата: 1
 
 Команда: py mathtool.py series --func sqplus --eps 0.001
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: точность вне диапазона
 Код возврата: 1
 
 Команда: py mathtool.py series --func sqplus --terms 6 --eps 0.0001
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool series [-h] --func {sqplus,third} (--terms TERMS | --eps EPS)
 mathtool series: error: argument --eps: not allowed with argument --terms
 Код возврата: 2
@@ -145,59 +145,59 @@ stdin: <пусто>
 stdout:
 F(x) = x / (x + 1)
 Значение интеграла: 15.7335
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py integrate --func ratio --from 0 --to 20 --steps 1000
 stdin: <пусто>
 stdout:
 F(x) = x / (x + 1)
 Значение интеграла: 16.9459
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py integrate --func ratio --from 0 --to 20 --steps 10000
 stdin: <пусто>
 stdout:
 F(x) = x / (x + 1)
 Значение интеграла: 16.9545
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py integrate --func ratio --from 5 --to 10 --steps 1000
 stdin: <пусто>
 stdout:
 F(x) = x / (x + 1)
 Значение интеграла: 4.3937
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py integrate --func root --from -4.9 --to 4.9 --steps 1000
 stdin: <пусто>
 stdout:
 F(x) = sqrt(x^2 + 1)
 Значение интеграла: 26.7976
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py integrate --func root --from -5 --to 5 --steps 100
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: предел вне промежутка
 Код возврата: 1
 
 Команда: py mathtool.py integrate --func ratio --from 4 --to 1 --steps 100
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: начальный предел не меньше конечного
 Код возврата: 1
 
 Команда: py mathtool.py integrate --func ratio --from 0 --to 20 --steps 100001
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: количество шагов вне диапазона
 Код возврата: 1
 
@@ -208,8 +208,8 @@ stdout:
 Дискриминант: 1
 x1 = 2.000
 x2 = 1.000
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py solve -c 2 -a 1 -b -3
 stdin: <пусто>
@@ -218,8 +218,8 @@ stdout:
 Дискриминант: 1
 x1 = 2.000
 x2 = 1.000
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py solve -a 1 -b -2 -c 1
 stdin: <пусто>
@@ -227,8 +227,8 @@ stdout:
 Уравнение квадратное
 Дискриминант: 0
 x = 1.000
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py solve -a 1 -b 0 -c 5
 stdin: <пусто>
@@ -236,43 +236,43 @@ stdout:
 Уравнение квадратное
 Дискриминант: -20
 Действительных корней нет
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py solve -a 0 -b 2 -c -5
 stdin: <пусто>
 stdout:
 Уравнение линейное
 x = 2.500
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py solve -a 0 -b 0 -c 7
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: это не уравнение
 Код возврата: 1
 
 Команда: py mathtool.py solve -a 50000 -b 1 -c 1
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: коэффициент A вне допустимого диапазона
 Код возврата: 1
 
 Команда: py mathtool.py solve -a abc -b 1 -c 1
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool solve [-h] [-a A] [-b B] [-c C]
 mathtool solve: error: argument -a: invalid int value: 'abc'
 Код возврата: 2
 
 Команда: py mathtool.py solve -x 1 -b -3 -c 2
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
 mathtool: error: unrecognized arguments: -x 1
 Код возврата: 2
@@ -284,8 +284,8 @@ stdout:
 Дискриминант: 1
 x1 = 2.000
 x2 = 1.000
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py solve
 stdin: 1\nx\n2\n
@@ -297,8 +297,8 @@ stderr:
 
 Команда: py mathtool.py solve -a 1 -b 2
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: укажите все три коэффициента либо ни одного
 Код возврата: 1
 
@@ -321,8 +321,8 @@ positional arguments:
 
 options:
   -h, --help            show this help message and exit
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py --help
 stdin: <пусто>
@@ -343,8 +343,8 @@ positional arguments:
 
 options:
   -h, --help            show this help message and exit
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py series --help
 stdin: <пусто>
@@ -357,50 +357,50 @@ options:
                         имя ряда
   --terms TERMS         сколько слагаемых сложить (1..10000)
   --eps EPS             точность: 0 < eps <= 0.0001
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py badcmd
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
 mathtool: error: argument command: invalid choice: 'badcmd' (choose from 'solve', 'stats', 'series', 'integrate', 'fill', 'sort', 'search')
 Код возврата: 2
 
 Команда: py mathtool.py series --func sqplus --terms 0
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: количество слагаемых вне диапазона
 Код возврата: 1
 
 Команда: py mathtool.py series --func sqplus --eps 0
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: точность вне диапазона
 Код возврата: 1
 
 Команда: py mathtool.py series --func third --eps 0.000001
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: точность не достигнута
 Код возврата: 1
 
 Команда: py mathtool.py series --func sqplus
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool series [-h] --func {sqplus,third} (--terms TERMS | --eps EPS)
 mathtool series: error: one of the arguments --terms --eps is required
 Код возврата: 2
 
 Команда: py mathtool.py integrate --func ratio --from 0 --to 20 --steps 0
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: количество шагов вне диапазона
 Код возврата: 1
 
@@ -414,8 +414,8 @@ options:
   -a A        коэффициент A
   -b B        коэффициент B
   -c C        коэффициент C
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py stats --help
 stdin: <пусто>
@@ -425,8 +425,8 @@ usage: mathtool stats [-h] [--input INPUT]
 options:
   -h, --help     show this help message and exit
   --input INPUT  файл с числами (без него — стандартный ввод)
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py integrate --help
 stdin: <пусто>
@@ -440,8 +440,8 @@ options:
   --from START         нижний предел
   --to END             верхний предел
   --steps STEPS        число прямоугольников (1..100000)
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py fill --help
 stdin: <пусто>
@@ -456,8 +456,8 @@ options:
   --max HIGH           наибольшее значение (по умолчанию 100)
   --seed SEED          начальное значение генератора
   -o, --output OUTPUT  файл для массива (без него — на экран)
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py sort --help
 stdin: <пусто>
@@ -472,8 +472,8 @@ options:
   --order {asc,desc}    asc — по возрастанию, desc — по убыванию
   -i, --input INPUT     файл с массивом (без него — клавиатура)
   -o, --output OUTPUT   файл для результата (без него — на экран)
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
 Команда: py mathtool.py search --help
 stdin: <пусто>
@@ -484,132 +484,252 @@ options:
   -h, --help         show this help message and exit
   -v, --value VALUE  искомое число, модуль не больше 1000
   -i, --input INPUT  файл с массивом по возрастанию (без него — клавиатура)
+stderr: <пусто>
+Код возврата: 0
+
+Команда: py mathtool.py series --func bad --terms 5
+stdin: <пусто>
+stdout: <пусто>
 stderr:
-<пусто>Код возврата: 0
+usage: mathtool series [-h] --func {sqplus,third} (--terms TERMS | --eps EPS)
+mathtool series: error: argument --func: invalid choice: 'bad' (choose from 'sqplus', 'third')
+Код возврата: 2
+
+Команда: py mathtool.py integrate --func bad --from 0 --to 1 --steps 10
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool integrate [-h] --func {ratio,root} --from START --to END
+                          --steps STEPS
+mathtool integrate: error: argument --func: invalid choice: 'bad' (choose from 'ratio', 'root')
+Код возврата: 2
+
+Команда: py mathtool.py solve -a
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool solve [-h] [-a A] [-b B] [-c C]
+mathtool solve: error: argument -a: expected one argument
+Код возврата: 2
+
+Команда: py mathtool.py solve -a 1 -b 2 -c 3 extra
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
+mathtool: error: unrecognized arguments: extra
+Код возврата: 2
 
 Команда: py mathtool.py stats --bad
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
 mathtool: error: unrecognized arguments: --bad
 Код возврата: 2
 
 Команда: py mathtool.py stats --input
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool stats [-h] [--input INPUT]
 mathtool stats: error: argument --input: expected one argument
 Код возврата: 2
 
 Команда: py mathtool.py stats extra
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
 mathtool: error: unrecognized arguments: extra
 Код возврата: 2
 
-Команда: py mathtool.py series --func bad --terms 5
+Команда: py mathtool.py stats --input numbers.txt extra
 stdin: <пусто>
-stdout:
-<пусто>stderr:
-usage: mathtool series [-h] --func {sqplus,third} (--terms TERMS | --eps EPS)
-mathtool series: error: argument --func: invalid choice: 'bad' (choose from 'sqplus', 'third')
+stdout: <пусто>
+stderr:
+usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
+mathtool: error: unrecognized arguments: extra
 Код возврата: 2
 
 Команда: py mathtool.py series --func sqplus --te 5
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool series [-h] --func {sqplus,third} (--terms TERMS | --eps EPS)
 mathtool series: error: one of the arguments --terms --eps is required
 Код возврата: 2
 
 Команда: py mathtool.py series --func sqplus --terms 5 --bad
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
 mathtool: error: unrecognized arguments: --bad
 Код возврата: 2
 
 Команда: py mathtool.py series --terms 5
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool series [-h] --func {sqplus,third} (--terms TERMS | --eps EPS)
 mathtool series: error: the following arguments are required: --func
 Код возврата: 2
 
 Команда: py mathtool.py series --func
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 usage: mathtool series [-h] --func {sqplus,third} (--terms TERMS | --eps EPS)
 mathtool series: error: argument --func: expected one argument
 Код возврата: 2
 
-Команда: py mathtool.py integrate --func bad --from 0 --to 1 --steps 10
+Команда: py mathtool.py series --func sqplus --terms 1 extra
 stdin: <пусто>
-stdout:
-<пусто>stderr:
-usage: mathtool integrate [-h] --func {ratio,root} --from START --to END
-                          --steps STEPS
-mathtool integrate: error: argument --func: invalid choice: 'bad' (choose from 'ratio', 'root')
+stdout: <пусто>
+stderr:
+usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
+mathtool: error: unrecognized arguments: extra
 Код возврата: 2
 
 Команда: py mathtool.py integrate --func ratio --from 1 --to 1 --steps 10
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: начальный предел не меньше конечного
 Код возврата: 1
 
 Команда: py mathtool.py integrate --func ratio --from -0.1 --to 20 --steps 10
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: предел вне промежутка
 Код возврата: 1
 
 Команда: py mathtool.py integrate --func ratio --from 0 --to 20.1 --steps 10
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: предел вне промежутка
 Код возврата: 1
 
 Команда: py mathtool.py integrate --func ratio --from nan --to 20 --steps 10
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: пределы должны быть конечными числами
 Код возврата: 1
 
 Команда: py mathtool.py integrate --func ratio --from 0 --to inf --steps 10
 stdin: <пусто>
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: пределы должны быть конечными числами
 Код возврата: 1
 
-Команда: py mathtool.py integrate --func ratio --from 0 --to 20
+Команда: py mathtool.py integrate --func ratio --from -inf --to 20 --steps 10
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool integrate [-h] --func {ratio,root} --from START --to END
+                          --steps STEPS
+mathtool integrate: error: argument --from: expected one argument
+Код возврата: 2
+
+Команда: py mathtool.py integrate --func ratio --from 0 --to 20 --steps 1
 stdin: <пусто>
 stdout:
-<пусто>stderr:
+F(x) = x / (x + 1)
+Значение интеграла: 0.0000
+stderr: <пусто>
+Код возврата: 0
+
+Команда: py mathtool.py integrate --func ratio --from 0 --to 20 --steps 100000
+stdin: <пусто>
+stdout:
+F(x) = x / (x + 1)
+Значение интеграла: 16.9554
+stderr: <пусто>
+Код возврата: 0
+
+Команда: py mathtool.py integrate --func ratio --from 0 --to 20
+stdin: <пусто>
+stdout: <пусто>
+stderr:
 usage: mathtool integrate [-h] --func {ratio,root} --from START --to END
                           --steps STEPS
 mathtool integrate: error: the following arguments are required: --steps
 Код возврата: 2
 
-Команда: "10001" | py mathtool.py stats
-stdin: 10001\n
-stdout:
-<пусто>stderr:
-ОШИБКА: значение 10001.0 по модулю больше 10000
-Код возврата: 1
+Команда: py mathtool.py integrate --func ratio --to 20 --steps 10
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool integrate [-h] --func {ratio,root} --from START --to END
+                          --steps STEPS
+mathtool integrate: error: the following arguments are required: --from
+Код возврата: 2
+
+Команда: py mathtool.py integrate --func ratio --from 0 --steps 10
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool integrate [-h] --func {ratio,root} --from START --to END
+                          --steps STEPS
+mathtool integrate: error: the following arguments are required: --to
+Код возврата: 2
+
+Команда: py mathtool.py integrate --from 0 --to 20 --steps 10
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool integrate [-h] --func {ratio,root} --from START --to END
+                          --steps STEPS
+mathtool integrate: error: the following arguments are required: --func
+Код возврата: 2
+
+Команда: py mathtool.py integrate --func ratio --from 0 --to 1 --steps 10 extra
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
+mathtool: error: unrecognized arguments: extra
+Код возврата: 2
+
+Команда: py mathtool.py integrate --func ratio --fr 0 --to 1 --steps 10
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool integrate [-h] --func {ratio,root} --from START --to END
+                          --steps STEPS
+mathtool integrate: error: the following arguments are required: --from
+Код возврата: 2
+
+Команда: py mathtool.py integrate --func ratio --from 0 --to 1 --ste 10
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool integrate [-h] --func {ratio,root} --from START --to END
+                          --steps STEPS
+mathtool integrate: error: the following arguments are required: --steps
+Код возврата: 2
+
+Команда: py mathtool.py integrate --func ratio --from 0 --to 1 --steps 10 --bad
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
+mathtool: error: unrecognized arguments: --bad
+Код возврата: 2
+
+Команда: py mathtool.py integrate --func ratio --from
+stdin: <пусто>
+stdout: <пусто>
+stderr:
+usage: mathtool integrate [-h] --func {ratio,root} --from START --to END
+                          --steps STEPS
+mathtool integrate: error: argument --from: expected one argument
+Код возврата: 2
 
 Команда: "10000" | py mathtool.py stats
 stdin: 10000\n
@@ -626,21 +746,42 @@ stdout:
 Наибольшее: 10000.000
 Положительных: 1
 Отрицательных: 0
+stderr: <пусто>
+Код возврата: 0
+
+Команда: "10001" | py mathtool.py stats
+stdin: 10001\n
+stdout: <пусто>
 stderr:
-<пусто>Код возврата: 0
+ОШИБКА: значение 10001.0 по модулю больше 10000
+Код возврата: 1
+
+Команда: "-10001" | py mathtool.py stats
+stdin: -10001\n
+stdout: <пусто>
+stderr:
+ОШИБКА: значение -10001.0 по модулю больше 10000
+Код возврата: 1
 
 Команда: "nan" | py mathtool.py stats
 stdin: nan\n
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: значение nan не является конечным числом
 Код возврата: 1
 
 Команда: "inf" | py mathtool.py stats
 stdin: inf\n
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: значение inf не является конечным числом
+Код возврата: 1
+
+Команда: "-inf" | py mathtool.py stats
+stdin: -inf\n
+stdout: <пусто>
+stderr:
+ОШИБКА: значение -inf не является конечным числом
 Код возврата: 1
 
 Команда: "1 2" | py mathtool.py stats
@@ -658,10 +799,10 @@ stdout:
 Наибольшее: 2.000
 Положительных: 2
 Отрицательных: 0
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
-Команда: "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1" | py mathtool.py stats
+Команда: 20 единиц | py mathtool.py stats
 stdin: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1\n
 stdout:
 Количество: 20
@@ -676,85 +817,12 @@ stdout:
 Наибольшее: 1.000
 Положительных: 20
 Отрицательных: 0
-stderr:
-<пусто>Код возврата: 0
+stderr: <пусто>
+Код возврата: 0
 
-Команда: "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1" | py mathtool.py stats
+Команда: 21 единица | py mathtool.py stats
 stdin: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1\n
-stdout:
-<пусто>stderr:
+stdout: <пусто>
+stderr:
 ОШИБКА: чисел больше 20
 Код возврата: 1
-
-Команда: py mathtool.py solve -a 1
-stdin: <пусто>
-stdout:
-<пусто>stderr:
-ОШИБКА: укажите все три коэффициента либо ни одного
-Код возврата: 1
-
-Команда: py mathtool.py solve -a 1 -b 2 -c 3 extra
-stdin: <пусто>
-stdout:
-<пусто>stderr:
-usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
-mathtool: error: unrecognized arguments: extra
-Код возврата: 2
-
-Команда: py mathtool.py fill -c 1 --bad
-stdin: <пусто>
-stdout:
-<пусто>stderr:
-usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
-mathtool: error: unrecognized arguments: --bad
-Код возврата: 2
-
-Команда: py mathtool.py fill -c
-stdin: <пусто>
-stdout:
-<пусто>stderr:
-usage: mathtool fill [-h] -c COUNT [--min LOW] [--max HIGH] [--seed SEED]
-                     [-o OUTPUT]
-mathtool fill: error: argument -c/--count: expected one argument
-Код возврата: 2
-
-Команда: py mathtool.py fill -c 1 extra
-stdin: <пусто>
-stdout:
-<пусто>stderr:
-usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
-mathtool: error: unrecognized arguments: extra
-Код возврата: 2
-
-Команда: py mathtool.py sort -m bad
-stdin: <пусто>
-stdout:
-<пусто>stderr:
-usage: mathtool sort [-h] -m {bubble,counting,insertion,selection}
-                     [--order {asc,desc}] [-i INPUT] [-o OUTPUT]
-mathtool sort: error: argument -m/--method: invalid choice: 'bad' (choose from 'bubble', 'counting', 'insertion', 'selection')
-Код возврата: 2
-
-Команда: py mathtool.py sort -m bubble --bad
-stdin: <пусто>
-stdout:
-<пусто>stderr:
-usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
-mathtool: error: unrecognized arguments: --bad
-Код возврата: 2
-
-Команда: py mathtool.py search -v 1 --bad
-stdin: <пусто>
-stdout:
-<пусто>stderr:
-usage: mathtool [-h] {solve,stats,series,integrate,fill,sort,search} ...
-mathtool: error: unrecognized arguments: --bad
-Код возврата: 2
-
-Команда: py mathtool.py search -v
-stdin: <пусто>
-stdout:
-<пусто>stderr:
-usage: mathtool search [-h] -v VALUE [-i INPUT]
-mathtool search: error: argument -v/--value: expected one argument
-Код возврата: 2
